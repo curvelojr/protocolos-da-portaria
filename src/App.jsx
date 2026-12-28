@@ -135,7 +135,7 @@ const gerarAssinaturaMock = (texto) => {
     '<path d="M28,62 Q52,18 76,58 T128,54 Q152,30 176,60 T242,48 Q265,42 285,55" fill="none" stroke="#064e3b" stroke-width="3" stroke-linecap="round"/>' +
     '<text x="28" y="88" font-family="sans-serif" font-size="11" fill="#64748b">' + texto + '</text>' +
     '</svg>';
-  return `data:image/svg+xml;base64,${btoa(unescape(encodeURIComponent(svg)))}`;
+  return 'data:image/svg+xml;base64,' + btoa(unescape(encodeURIComponent(svg)));
 };
 
 const diasAtrasISO = (dias, horas = 2) => {
@@ -600,4 +600,4 @@ export default function App() {
     );
     setModalWhatsApp((prev) =>
       prev && prev.id === encomendaId
-        ? { ...prev, avisoEnviado: true, dataAviso: agora }
+        ? { ...prev, avisoEnviado:
