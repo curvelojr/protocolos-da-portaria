@@ -129,11 +129,12 @@ const SUGESTOES_MORADORES = [
 
 // Gera uma assinatura SVG fictícia em dataURL para o histórico inicial
 const gerarAssinaturaMock = (texto) => {
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="320" height="100" viewBox="0 0 320 100">
-    <rect width="100%" height="100%" fill="#f8fafc"/>
-    <path d="M28,62 Q52,18 76,58 T128,54 Q152,30 176,60 T242,48 Q265,42 285,55" fill="none" stroke="#064e3b" stroke-width="3" stroke-linecap="round"/>
-    <text x="28" y="88" font-family="sans-serif" font-size="11" fill="#64748b">${texto}</text>
-  </svg>`;
+  const svg =
+    '<svg xmlns="http://www.w3.org/2000/svg" width="320" height="100" viewBox="0 0 320 100">' +
+    '<rect width="100%" height="100%" fill="#f8fafc"/>' +
+    '<path d="M28,62 Q52,18 76,58 T128,54 Q152,30 176,60 T242,48 Q265,42 285,55" fill="none" stroke="#064e3b" stroke-width="3" stroke-linecap="round"/>' +
+    '<text x="28" y="88" font-family="sans-serif" font-size="11" fill="#64748b">' + texto + '</text>' +
+    '</svg>';
   return `data:image/svg+xml;base64,${btoa(unescape(encodeURIComponent(svg)))}`;
 };
 
